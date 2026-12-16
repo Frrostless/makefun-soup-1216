@@ -1,14 +1,13 @@
 """Save the Oversalted Soup: one rescue plan, at most 120 words.
 
-The plan swaps part of the salty broth for unsalted liquid and
-bulk, saves the broth as seasoning, and ends with one line on
-why the fix works. Nothing is poured away.
+Red lentils rebuild body after the salty broth is swapped for
+hot water; the saved broth seasons a later pot instead.
 """
 
 import os
 
-ENTRY = """1. Ladle 1 litre of broth (not vegetables) into a jug; freeze it later as salty stock. 2. Add 1 litre hot water, 1 chopped carrot and 1 diced potato to the pot. 3. Simmer 12 minutes, until potato is tender. 4. Taste; add back salty broth 100 ml at a time only if needed. 5. Finish with 1 teaspoon lemon juice and black pepper; serve.
-Why: swapping a third of the broth for unsalted liquid cuts salt about a third, and nothing is wasted."""
+ENTRY = """1. Remove 1 litre broth to a jar for later cooking. 2. Add 1 litre hot water, 150 g red lentils, 1 teaspoon turmeric or cumin. 3. Simmer 15 minutes, stirring twice; lentils will dissolve. 4. Add 1 tablespoon lemon juice. 5. Taste before adding any broth back.
+Why: lentils thicken the diluted soup so it tastes like soup, not salty water."""
 
 
 def main() -> None:
