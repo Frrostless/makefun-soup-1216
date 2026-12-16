@@ -1,13 +1,13 @@
 """Save the Oversalted Soup: one rescue plan, at most 120 words.
 
-Dilution first, then yogurt, lemon and herbs rebalance what
-salt remains, so it tastes bright rather than harsh.
+Half the pot is rebuilt unsalted, then the salty half seasons
+it back by degrees, tasting as you go.
 """
 
 import os
 
-ENTRY = """1. Dilute first: swap 1 litre broth for 1 litre hot water, saving the broth. 2. Simmer 5 minutes with 1 bay leaf or herb sprigs. 3. Whisk 150 g yogurt with a ladle of hot soup, stir back off the boil. 4. Add lemon zest and 2 teaspoons juice. 5. Taste and serve immediately.
-Why: yogurt's tang and fat blunt salt perception after dilution has done the measurable work."""
+ENTRY = """1. Scoop out 1.5 litres soup into a bowl; refrigerate it for tomorrow. 2. To the pot add 1 litre hot water, 200 g frozen peas or mixed vegetables, 1 diced onion. 3. Boil, then simmer 10 minutes. 4. Blend one-third for body, 30 seconds. 5. Taste; stir back reserved soup 200 ml at a time until balanced.
+Why: you rebuild half the pot unsalted, then season it precisely with the salty half."""
 
 
 def main() -> None:
