@@ -1,13 +1,13 @@
 """Save the Oversalted Soup: one rescue plan, at most 120 words.
 
-Red lentils rebuild body after the salty broth is swapped for
-hot water; the saved broth seasons a later pot instead.
+Dilution happens twice: once in the pot, once in each bowl over
+plain rice or couscous with yogurt on top.
 """
 
 import os
 
-ENTRY = """1. Remove 1 litre broth to a jar for later cooking. 2. Add 1 litre hot water, 150 g red lentils, 1 teaspoon turmeric or cumin. 3. Simmer 15 minutes, stirring twice; lentils will dissolve. 4. Add 1 tablespoon lemon juice. 5. Taste before adding any broth back.
-Why: lentils thicken the diluted soup so it tastes like soup, not salty water."""
+ENTRY = """1. Swap 600 ml broth for 600 ml hot water; save broth. 2. Simmer 5 minutes; add lemon 2 teaspoons. 3. Put 1/2 cup cooked plain rice or couscous in each bowl. 4. Ladle soup over; top with 1 tablespoon yogurt and herbs. 5. Serve unsalted bread; no salt on table.
+Why: pot dilution plus unsalted bulk in the bowl cuts salt twice without throwing food away."""
 
 
 def main() -> None:
